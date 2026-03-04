@@ -1,6 +1,6 @@
 <h3 align="center">⚙️ DevOps Engineer | Cloud & Automation</h3>
 
-```bash
+<pre>
 $ kubectl describe engineer rajesh
 
 Name:        Rajesh
@@ -14,3 +14,4 @@ DevOps:      Docker • Kubernetes • Terraform • Ansible • Jenkins
 
 Mission:     Automate • Scale • Optimize
 Status:      Running in Production 🚀
+</pre>
